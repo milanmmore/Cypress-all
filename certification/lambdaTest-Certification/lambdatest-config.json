@@ -1,0 +1,33 @@
+{
+   "lambdatest_auth": {
+      "username": "milanmmore2025",
+      "access_key": "LT_QkvsnfQLd1eO2PoANSNmNXhcKSJfc9TRny00JTCYuY1Tsfj"
+   },
+   "browsers": [
+      {
+         "browser": "Chrome",
+         "platform": "Windows 10",
+         "versions": [
+            "latest-1"
+         ]
+      },
+      {
+         "browser": "Edge",
+         "platform": "macOS Catalina",
+         "versions": [
+            "latest-1"
+         ]
+      }
+   ],
+   "run_settings": {
+      "build_name": "LT-BUILD-8",
+      "parallels": 2,
+      "network": false,
+      "specs":"./cypress/e2e/*.cy.js",
+      "headless": false
+   },
+   "tunnel_settings": {
+      "tunnel": false,
+      "tunnel_name": null
+   }
+}

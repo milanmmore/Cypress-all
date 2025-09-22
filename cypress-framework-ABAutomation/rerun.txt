@@ -1,0 +1,4 @@
+cypress/e2e/tests/SmokeTest1.cy.js:::Add to cart flow - 5
+cypress/e2e/tests/SmokeTest1.cy.js:::Add to cart flow - 6
+cypress/e2e/tests/addToCartTest.cy.js:::Add to cart flow - 2 
+cypress/e2e/tests/addToCartTest.cy.js:::Add to cart flow - 3

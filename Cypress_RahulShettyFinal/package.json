@@ -1,0 +1,24 @@
+{
+  "name": "cypress_rahulshetty",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@cypress/browserify-preprocessor": "latest",
+    "npx": "^3.0.0"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.0.1",
+    "@bahmutov/cy-api": "^1.6.2",
+    "@cypress/webpack-preprocessor": "^6.0.4",
+    "@types/node": "^22.15.18",
+    "cypress": "^14.3.3",
+    "cypress-iframe": "^1.0.1",
+    "typescript": "^5.8.3"
+  }
+}
