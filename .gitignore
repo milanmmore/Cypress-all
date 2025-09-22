@@ -1,0 +1,17 @@
+# macOS system files
+.DS_Store
+
+# Node dependencies
+node_modules/
+
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+
+# Logs and temp
+*.log
+*.tmp
+
+# IDE/editor configs
+.vscode/
+.idea/
